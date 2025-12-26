@@ -1,0 +1,23 @@
+{
+    "name": "Analog Dream: Beige Terminal",
+    "background": "#f5f0e8",
+    "foreground": "#2d2a27",
+    "cursorColor": "#2d2a27",
+    "selectionBackground": "#d4c8b8",
+    "black": "#1a1d21",
+    "red": "#9d0006",
+    "green": "#79740e",
+    "yellow": "#d65d0e",
+    "blue": "#076678",
+    "magenta": "#b16286",
+    "cyan": "#458588",
+    "white": "#2d2a27",
+    "brightBlack": "#928374",
+    "brightRed": "#cc241d",
+    "brightGreen": "#79740e",
+    "brightYellow": "#d65d0e",
+    "brightBlue": "#076678",
+    "brightMagenta": "#b16286",
+    "brightCyan": "#458588",
+    "brightWhite": "#2d2a27"
+}

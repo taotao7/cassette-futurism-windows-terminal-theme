@@ -1,0 +1,23 @@
+{
+    "name": "Analog Dream: Magnetic Night",
+    "background": "#1a1d21",
+    "foreground": "#d4d4d4",
+    "cursorColor": "#ffb86c",
+    "selectionBackground": "#3a4a5a",
+    "black": "#1a1d21",
+    "red": "#ff5555",
+    "green": "#50fa7b",
+    "yellow": "#ffb86c",
+    "blue": "#8be9fd",
+    "magenta": "#bd93f9",
+    "cyan": "#8be9fd",
+    "white": "#d4d4d4",
+    "brightBlack": "#6272a4",
+    "brightRed": "#ff5555",
+    "brightGreen": "#50fa7b",
+    "brightYellow": "#ffb86c",
+    "brightBlue": "#8be9fd",
+    "brightMagenta": "#bd93f9",
+    "brightCyan": "#8be9fd",
+    "brightWhite": "#f8f8f2"
+}
